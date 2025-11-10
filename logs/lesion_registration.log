@@ -1,0 +1,23 @@
+2025-11-10 14:49:32 [INFO] Logger initialized. Writing to: /Users/nataliaglazman/Desktop/PhD/work/mri_preproc/logs/lesion_registration.log
+2025-11-10 14:49:37 [INFO] Workflow created
+2025-11-10 14:49:37 [INFO] Starting registration
+2025-11-10 14:49:37 [INFO] Error: Exception raised while executing Node reg_aladdin.
+
+Cmdline:
+	reg_aladin -aff 002_S_0413_aff.txt -flo /Users/nataliaglazman/Desktop/PhD/work/mri_preproc/ADNI/t2/002_S_0413.nii.gz -nac -omp 1 -platf 1 -ref /Users/nataliaglazman/Desktop/PhD/work/mri_preproc/ADNI/t1/002_S_0413.nii.gz -res /Users/nataliaglazman/Desktop/PhD/work/mri_preproc/ADNI/t2_reg/002_S_0413.nii.gz -rigOnly
+Stdout:
+
+Stderr:
+
+Traceback:
+	Traceback (most recent call last):
+	  File "/opt/miniconda3/envs/mri_preproc_env/lib/python3.14/site-packages/nipype/interfaces/base/core.py", line 401, in run
+	    runtime = self._run_interface(runtime)
+	  File "/opt/miniconda3/envs/mri_preproc_env/lib/python3.14/site-packages/nipype/interfaces/base/core.py", line 756, in _run_interface
+	    raise OSError(
+	    ...<3 lines>...
+	    )
+	OSError: No command "reg_aladin" found on host bioeng617-mac. Please check that the corresponding package is installed.
+
+2025-11-10 14:49:37 [INFO] Failed to register 002_S_0413 t2
+2025-11-10 14:49:37 [INFO] Registration complete
