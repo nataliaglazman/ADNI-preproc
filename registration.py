@@ -21,10 +21,10 @@ def main():
     # Set the log level to ERROR
     logging.getLogger("nipype.workflow").setLevel(logging.ERROR)
 
-    base_folder = "/Users/nataliaglazman/Desktop/PhD/work/mri_preproc/ADNI"
+    base_folder = "/home/ng24/mri_preproc/ADNI-preproc/ADNI"
     # base_folder = "notebooks/xnat_processed"
 
-    os.makedirs(f"{base_folder}/t2_reg", exist_ok=True)
+    os.makedirs(f"{base_folder}/nifti_registered", exist_ok=True)
     # os.makedirs(f"{base_folder}/bval_reg", exist_ok=True)
     # os.makedirs(f"{base_folder}/t2_reg_masks", exist_ok=True)
 
@@ -50,17 +50,16 @@ def main():
     LOGGER.info("Starting registration")
 
     for label in tqdm(
-        os.listdir(f"{base_folder}/t1"), total=len(os.listdir(f"{base_folder}/t1"))
+        os.listdir(f"{base_folder}/t2"), total=len(os.listdir(f"{base_folder}/t2"))
     ):
         label = str(label).split(".")[0]
         print(f"Registering {label} t2 and bval to t1")
+    
 
-        t1_path = os.path.join(base_folder, "t1", f"{label}.nii.gz")
-        t1_path = os.path.abspath(t1_path)
+        t1_path = '/home/ng24/mri_preproc/ADNI-preproc/ADNI/mni/icbm_avg_152_t1_tal_lin.nii'
         t2_path = os.path.join(base_folder, "t2", f"{label}.nii.gz")
         t2_path = os.path.abspath(t2_path)
-        # t2_mask_path = os.path.join(base_folder, "t2_masks", f"{label}.nii.gz")
-        # t2_mask_reg_path = os.path.join(base_folder, "t2_reg_masks", f"{label}.nii.gz")
+        print(t2_path)
 
         affine_path = os.path.join(base_folder, "registration", "reg_aladdin", f"{label}_aff.txt")
         affine_path = os.path.abspath(affine_path)

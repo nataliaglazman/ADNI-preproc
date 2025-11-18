@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<idaxs xmlns="http://ida.loni.usc.edu" 
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="/xsds/idaxs_2_0.xsd">
+<project xmlns="">
+ <projectIdentifier>ADNI</projectIdentifier>
+ <projectDescription>Alzheimer&#039;s Disease Neuroimaging Initiative</projectDescription>
+ <siteKey>082</siteKey>
+ <subject>
+  <subjectIdentifier>082_S_1256</subjectIdentifier>
+  <researchGroup>CN</researchGroup>
+  <subjectSex>F</subjectSex>
+  <subjectInfo item="APOE A1">3</subjectInfo>
+  <subjectInfo item="APOE A2">4</subjectInfo>
+  <visit>
+   <visitIdentifier>ADNI Baseline</visitIdentifier>
+   <assessment name="Neuropsychiatric Inventory-Questionnaire (NPI-Q)">
+    <component name="Neuropsychiatric Inventory Q - Total Score">
+     <assessmentScore attribute="NPISCORE">0.0</assessmentScore>
+    </component>
+   </assessment>
+   <assessment name="Functional Assessment Questionnaire">
+    <component name="FAQ Total score">
+     <assessmentScore attribute="FAQTOTAL">0.0</assessmentScore>
+    </component>
+   </assessment>
+  </visit>
+  <study>
+   <studyIdentifier>13405</studyIdentifier>
+   <subjectAge>71.7041</subjectAge>
+   <ageQualifier>Y</ageQualifier>
+   <weightKg>88.5</weightKg>
+   <postMortem>F</postMortem>
+   <series>
+    <seriesIdentifier>41766</seriesIdentifier>
+    <modality>MRI</modality>
+    <dateAcquired>2007-02-23</dateAcquired>
+   </series>
+   <imagingProtocol>
+    <imageUID>78261</imageUID>
+    <description>B1-calibration Body</description>
+    <protocolTerm>
+     <protocol term="Acquisition Type">3D</protocol>
+     <protocol term="Weighting">T1</protocol>
+     <protocol term="Pulse Sequence">GR</protocol>
+     <protocol term="Slice Thickness">2.5</protocol>
+     <protocol term="TE">1.25</protocol>
+     <protocol term="TR">3.4</protocol>
+     <protocol term="TI">0.0</protocol>
+     <protocol term="Coil">PA</protocol>
+     <protocol term="Flip Angle">2.0</protocol>
+     <protocol term="Acquisition Plane">SAGITTAL</protocol>
+     <protocol term="Matrix X">128.0</protocol>
+     <protocol term="Matrix Y">128.0</protocol>
+     <protocol term="Matrix Z">96.0</protocol>
+     <protocol term="Pixel Spacing X">2.34375</protocol>
+     <protocol term="Pixel Spacing Y">2.34375</protocol>
+     <protocol term="Manufacturer">SIEMENS</protocol>
+     <protocol term="Mfg Model">Trio</protocol>
+     <protocol term="Field Strength">3.0</protocol>
+    </protocolTerm>
+   </imagingProtocol>
+  </study>
+ </subject>
+</project>
+</idaxs>

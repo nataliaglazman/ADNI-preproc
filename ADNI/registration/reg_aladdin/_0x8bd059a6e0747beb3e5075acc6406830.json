@@ -1,0 +1,36 @@
+[
+    [
+        "flo_file",
+        [
+            "/home/ng24/mri_preproc/ADNI-preproc/ADNI/t2/002_S_0413.nii.gz",
+            "110edae7579413e84bdb673ac01e2781"
+        ]
+    ],
+    [
+        "nac_flag",
+        true
+    ],
+    [
+        "omp_core_val",
+        1
+    ],
+    [
+        "platform_val",
+        1
+    ],
+    [
+        "ref_file",
+        [
+            "/home/ng24/mri_preproc/ADNI-preproc/ADNI/mni/icbm_avg_152_t1_tal_lin.nii",
+            "03913c99c1deea67e6a5a338e2e8c81b"
+        ]
+    ],
+    [
+        "res_file",
+        "/home/ng24/mri_preproc/ADNI-preproc/ADNI/t2_reg/002_S_0413.nii.gz"
+    ],
+    [
+        "rig_only_flag",
+        true
+    ]
+]

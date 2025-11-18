@@ -1,0 +1,1 @@
+reg_f3d -cpp 002_S_0413_cpp.nii.gz -flo /home/ng24/mri_preproc/ADNI-preproc/ADNI/t2/002_S_0413.nii.gz -omp 1 -ref /home/ng24/mri_preproc/ADNI-preproc/ADNI/mni/icbm_avg_152_t1_tal_lin.nii -res /home/ng24/mri_preproc/ADNI-preproc/ADNI/t2_reg/002_S_0413.nii.gz

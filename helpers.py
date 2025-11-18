@@ -12,13 +12,14 @@ def register_images(
     target_path,
     ald_output_path,
     resample_data=True,
-    resample_adc_mask=True,
+    resample_adc_mask=False,
 ):
     reg_ald.inputs.ref_file = source_path
     reg_ald.inputs.flo_file = target_path
     reg_ald.inputs.res_file = ald_output_path
     reg_ald.inputs.rig_only_flag = True
     reg_ald.inputs.nac_flag = True
+    reg_ald.gpuid_val = 1  # Use CPU
     # reg_ald.inputs.omp_core_val = 8
     reg_ald.inputs.platform_val = 1
     wf_ald.run()
