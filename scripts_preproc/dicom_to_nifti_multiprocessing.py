@@ -10,6 +10,8 @@ from pathlib import Path
 from multiprocessing import Pool, cpu_count
 from functools import partial
 import sys
+from typing import List
+from glob import glob
 
 def process_sequence(person, person_dir, out_dir, seq_dir):
     """
@@ -21,7 +23,7 @@ def process_sequence(person, person_dir, out_dir, seq_dir):
         out_dir: Output base directory
         seq_dir: Sequence subdirectory name
     """
-    seq_name = seq_dir.lower()
+    seq_name = seq_dir
     
     # Skip calibration directories
     if 'calibration' in seq_name:
@@ -36,7 +38,7 @@ def process_sequence(person, person_dir, out_dir, seq_dir):
         modality = 'T2'
     
     # Check if output files already exist
-    existing_files = list(output_path.glob(f'{person}_*.nii*'))
+    existing_files = list(output_path.glob(f'{person}*.nii*'))
     if existing_files:
         return f"⊘ Skipped (exists): {person}/{seq_dir} -> {modality}"
     
@@ -104,8 +106,8 @@ def main():
     """Main function to orchestrate parallel processing."""
     
     # Configuration
-    base_path = Path('.')  # Current directory
-    out_dir = Path('../ADNI_nifti')
+    base_path = Path('/data/natalia/ADNI_FLAIR/ADNI')  # Current directory
+    out_dir = Path('data/natalia/ADNI_nifti')   # Output directory
     
     # Create output directory
     if not out_dir.exists():

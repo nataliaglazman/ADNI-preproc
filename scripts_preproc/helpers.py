@@ -19,8 +19,9 @@ def register_images(
     reg_ald.inputs.res_file = ald_output_path
     reg_ald.inputs.rig_only_flag = True
     reg_ald.inputs.nac_flag = True
-    reg_ald.gpuid_val = 1  # Use CPU
+    # reg_ald.gpuid_val = 2  # Use CPU
     # reg_ald.inputs.omp_core_val = 8
+    reg_ald.inputs.aff_file = affine_path
     reg_ald.inputs.platform_val = 1
     wf_ald.run()
 

@@ -1,0 +1,6 @@
+ADNI/
+__pycache__/
+*.csv
+*.txt
+dcm2niix
+*.ipynb
