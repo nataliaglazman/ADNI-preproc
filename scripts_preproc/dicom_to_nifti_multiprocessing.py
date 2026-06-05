@@ -83,9 +83,8 @@ def process_person(person_dir_name, base_path, out_dir):
     person_dir = base_path / person_dir_name
     person = person_dir_name
     
-    # Create output directories
+    # Create output directories (T1-only dataset)
     (out_dir / person / 't1').mkdir(parents=True, exist_ok=True)
-    (out_dir / person / 't2').mkdir(parents=True, exist_ok=True)
     
     results = []
     
@@ -106,8 +105,8 @@ def main():
     """Main function to orchestrate parallel processing."""
     
     # Configuration
-    base_path = Path('/data/natalia/ADNI_FLAIR/ADNI')  # Current directory
-    out_dir = Path('data/natalia/ADNI_nifti')   # Output directory
+    base_path = Path('/data/natalia/ADNI_synthseg_originals/ADNI')  # Input DICOM directory
+    out_dir = Path('/data/natalia/ADNI_synthseg_originals_nifti')   # Output directory
     
     # Create output directory
     if not out_dir.exists():
